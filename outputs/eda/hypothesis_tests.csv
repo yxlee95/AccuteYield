@@ -1,0 +1,4 @@
+hypothesis,test,test_statistic,p_value,alpha,reject_h0
+TotalGoals differs across match result groups (H/D/A),Kruskal-Wallis,148.12583832082572,6.83727259292512e-33,0.05,True
+elo_diff is greater for home wins than non-home wins,Mann-Whitney U (one-sided),1244425.5,8.385671606341534e-79,0.05,True
+home_rest_days and away_rest_days have equal distribution,Wilcoxon signed-rank,660909.0,0.7726015277220747,0.05,False

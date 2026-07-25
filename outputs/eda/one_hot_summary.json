@@ -1,0 +1,63 @@
+{
+  "categorical_columns": [
+    "HomeTeam",
+    "AwayTeam"
+  ],
+  "category_counts": {
+    "HomeTeam": 30,
+    "AwayTeam": 30
+  },
+  "encoded_shape": [
+    2660,
+    60
+  ],
+  "sparse_matrix_density": 0.03333333333333333,
+  "feature_name_sample": [
+    "HomeTeam_AFC Bournemouth",
+    "HomeTeam_Arsenal",
+    "HomeTeam_Aston Villa",
+    "HomeTeam_Brentford",
+    "HomeTeam_Brighton Hove Albion",
+    "HomeTeam_Burnley",
+    "HomeTeam_Cardiff City",
+    "HomeTeam_Chelsea",
+    "HomeTeam_Crystal Palace",
+    "HomeTeam_Everton",
+    "HomeTeam_Fulham",
+    "HomeTeam_Huddersfield Town",
+    "HomeTeam_Leeds United",
+    "HomeTeam_Leicester City",
+    "HomeTeam_Liverpool",
+    "HomeTeam_Luton Town",
+    "HomeTeam_Manchester City",
+    "HomeTeam_Manchester United",
+    "HomeTeam_Newcastle United",
+    "HomeTeam_Norwich City"
+  ],
+  "top_categories": {
+    "HomeTeam": {
+      "Arsenal": 133,
+      "Liverpool": 133,
+      "Chelsea": 133,
+      "Crystal Palace": 133,
+      "Everton": 133,
+      "West Ham United": 133,
+      "Brighton Hove Albion": 133,
+      "Newcastle United": 133,
+      "Manchester United": 133,
+      "Manchester City": 133
+    },
+    "AwayTeam": {
+      "Arsenal": 133,
+      "Brighton Hove Albion": 133,
+      "Everton": 133,
+      "Chelsea": 133,
+      "Newcastle United": 133,
+      "Manchester City": 133,
+      "Tottenham Hotspur": 133,
+      "West Ham United": 133,
+      "Manchester United": 133,
+      "Liverpool": 133
+    }
+  }
+}

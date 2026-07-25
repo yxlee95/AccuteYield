@@ -1,0 +1,112 @@
+Metadata-Version: 2.4
+Name: accuteyield-epl
+Version: 0.1.0
+Summary: Leakage-safe EPL match prediction workspace for result and goals forecasting.
+Requires-Python: >=3.11
+Description-Content-Type: text/markdown
+Requires-Dist: catboost>=1.2
+Requires-Dist: matplotlib>=3.8
+Requires-Dist: numpy==1.26.4
+Requires-Dist: pandas==2.0.3
+Requires-Dist: scikit-learn==1.4.2
+Requires-Dist: seaborn>=0.13
+Requires-Dist: scipy==1.11.4
+Requires-Dist: xgboost>=2.1
+Provides-Extra: dev
+Requires-Dist: pytest>=8.0; extra == "dev"
+
+# AccuteYield EPL Prediction Workspace
+
+This workspace is structured as a small, maintainable data science project rather than a loose script folder. It predicts:
+
+- match result: home win, draw, away win
+- expected total goals
+
+The pipeline is explicitly leakage-safe for future prediction use cases: current-match statistics such as shots, possession, cards, corners, tackles, and similar post-match fields are excluded from model features.
+
+## Workspace Layout
+
+```text
+.
+|-- configs/
+|   `-- modeling.yaml
+|-- docs/
+|   `-- methodology.md
+|-- outputs/
+|-- scripts/
+|   `-- train_models.py
+|-- src/
+|   `-- accuteyield/
+|       |-- __init__.py
+|       |-- config.py
+|       |-- data.py
+|       |-- features.py
+|       |-- modeling.py
+|       `-- pipeline.py
+|-- tests/
+|   `-- test_pipeline.py
+|-- AccuteYield_master_data.csv
+|-- MODEL_REPORT.md
+`-- pyproject.toml
+```
+
+## Install
+
+Windows quick start:
+
+```bat
+python -m venv .venv
+.venv\Scripts\activate.bat
+python -m pip install --upgrade pip
+python -m pip install -e .[dev]
+```
+
+If you already have an existing `.venv`, just activate it and run the install lines again.
+
+```powershell
+python -m pip install -e .[dev]
+```
+
+## Train
+
+```powershell
+python scripts/train_models.py
+```
+
+This writes:
+
+- `outputs/model_summary.json`
+- `outputs/match_predictions_latest_season.csv`
+
+## Test
+
+```powershell
+pytest
+```
+
+## EDA
+
+```powershell
+python scripts/run_eda.py
+```
+
+This writes an EDA bundle under `outputs/eda`, including:
+
+- missing-value summaries
+- IQR outlier summaries
+- numeric descriptive statistics
+- one-hot encoding footprint and category stats
+- feature-feature and feature-target correlation studies
+- a readable markdown report (`outputs/eda/eda_report.md`)
+
+## Project Design
+
+- `data.py`: data loading and chronological ordering
+- `features.py`: pre-match, lagged team-state feature engineering
+- `modeling.py`: model construction and evaluation
+- `pipeline.py`: end-to-end training workflow and output writing
+- `config.py`: workspace paths and shared constants
+
+## Modeling Principle
+
+For future fixtures, only information available before kickoff should be used. This project therefore relies on fixture metadata, rolling team form, rest days, and Elo-style team ratings computed from prior matches only.

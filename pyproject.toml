@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "accuteyield-epl"
+version = "0.1.0"
+description = "Leakage-safe EPL match prediction workspace for result and goals forecasting."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "catboost>=1.2",
+  "matplotlib>=3.8",
+  "numpy==1.26.4",
+  "pandas==2.0.3",
+  "scikit-learn==1.4.2",
+  "seaborn>=0.13",
+  "scipy==1.11.4",
+  "xgboost>=2.1",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0",
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

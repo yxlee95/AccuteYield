@@ -1,0 +1,19 @@
+{
+  "report_path": "C:\\Users\\leeyong.xian\\Documents\\AccuteYield\\outputs\\eda\\eda_report.md",
+  "raw_missing_columns": 1,
+  "raw_outlier_columns": 55,
+  "engineered_missing_columns": 3,
+  "engineered_high_corr_pairs": 20,
+  "one_hot_encoded_features": 60,
+  "hypothesis_tests_run": 3,
+  "plots_generated_total": 210,
+  "plot_group_counts": {
+    "numeric_density": 30,
+    "numeric_boxplot": 30,
+    "numeric_histogram": 30,
+    "numeric_scatter_total_goals": 29,
+    "numeric_scatter_result_code": 30,
+    "encoded_histogram": 60,
+    "correlation": 1
+  }
+}

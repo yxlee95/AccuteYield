@@ -1,0 +1,188 @@
+{
+  "holdout_season": "2023-2024",
+  "train_matches": 2280,
+  "test_matches": 380,
+  "result_model": {
+    "selected_model": "catboost",
+    "selected_model_cv_accuracy": 0.5279605263157894,
+    "selected_model_accuracy": 0.5763157894736842,
+    "selected_model_macro_f1": 0.43874594717291354,
+    "baseline_accuracy": 0.4605263157894737
+  },
+  "result_model_comparison": {
+    "logistic_regression": {
+      "cv_accuracy": 0.4594298245614035,
+      "best_params": {
+        "C": 0.1
+      },
+      "accuracy": 0.4394736842105263,
+      "macro_f1": 0.434114882835728
+    },
+    "xgboost": {
+      "cv_accuracy": 0.49835526315789475,
+      "best_params": {
+        "colsample_bytree": 0.9,
+        "learning_rate": 0.05,
+        "max_depth": 4,
+        "min_child_weight": 2,
+        "n_estimators": 250,
+        "subsample": 0.9
+      },
+      "accuracy": 0.5421052631578948,
+      "macro_f1": 0.444892371242337
+    },
+    "catboost": {
+      "cv_accuracy": 0.5279605263157894,
+      "best_params": {
+        "depth": 5,
+        "iterations": 300,
+        "l2_leaf_reg": 6.0,
+        "learning_rate": 0.05
+      },
+      "accuracy": 0.5763157894736842,
+      "macro_f1": 0.43874594717291354
+    }
+  },
+  "goals_model": {
+    "selected_model": "poisson",
+    "selected_model_cv_mae": 1.322165433076294,
+    "best_params": {
+      "alpha": 10.0
+    },
+    "mae": 1.376631535248868,
+    "rmse": 1.7234787975955825,
+    "baseline_mae": 1.3904709141274243,
+    "baseline_rmse": 1.7328188050342517,
+    "model_comparison": {
+      "poisson": {
+        "cv_mae": 1.322165433076294,
+        "best_params": {
+          "alpha": 10.0
+        },
+        "mae": 1.376631535248868,
+        "rmse": 1.7234787975955825
+      },
+      "xgboost": {
+        "cv_mae": 1.3668554878156436,
+        "best_params": {
+          "colsample_bytree": 0.9,
+          "learning_rate": 0.05,
+          "max_depth": 6,
+          "n_estimators": 250,
+          "subsample": 0.9
+        },
+        "mae": 1.4436253814320816,
+        "rmse": 1.7781719781030099
+      },
+      "catboost": {
+        "cv_mae": 1.3261500342253991,
+        "best_params": {
+          "depth": 7,
+          "iterations": 300,
+          "l2_leaf_reg": 6.0,
+          "learning_rate": 0.05
+        },
+        "mae": 1.3882933993566287,
+        "rmse": 1.7243067183305896
+      }
+    }
+  },
+  "home_goals_model": {
+    "selected_model": "poisson",
+    "selected_model_cv_mae": 0.9581957325710879,
+    "best_params": {
+      "alpha": 1.0
+    },
+    "mae": 1.0206303081800998,
+    "rmse": 1.2811223923166477,
+    "baseline_mae": 1.1223638042474609,
+    "baseline_rmse": 1.3924056430923277,
+    "model_comparison": {
+      "poisson": {
+        "cv_mae": 0.9581957325710879,
+        "best_params": {
+          "alpha": 1.0
+        },
+        "mae": 1.0206303081800998,
+        "rmse": 1.2811223923166477
+      },
+      "xgboost": {
+        "cv_mae": 0.9896327195407746,
+        "best_params": {
+          "colsample_bytree": 0.9,
+          "learning_rate": 0.05,
+          "max_depth": 4,
+          "n_estimators": 250,
+          "subsample": 0.9
+        },
+        "mae": 1.0776843772122735,
+        "rmse": 1.3314376515318282
+      },
+      "catboost": {
+        "cv_mae": 0.9642602909695037,
+        "best_params": {
+          "depth": 5,
+          "iterations": 300,
+          "l2_leaf_reg": 6.0,
+          "learning_rate": 0.05
+        },
+        "mae": 1.0313237508179993,
+        "rmse": 1.2935491537620563
+      }
+    }
+  },
+  "away_goals_model": {
+    "selected_model": "poisson",
+    "selected_model_cv_mae": 0.9103006714425345,
+    "best_params": {
+      "alpha": 3.0
+    },
+    "mae": 0.9175626807955987,
+    "rmse": 1.2074416879241598,
+    "baseline_mae": 0.9860803324099723,
+    "baseline_rmse": 1.2973640469423198,
+    "model_comparison": {
+      "poisson": {
+        "cv_mae": 0.9103006714425345,
+        "best_params": {
+          "alpha": 3.0
+        },
+        "mae": 0.9175626807955987,
+        "rmse": 1.2074416879241598
+      },
+      "xgboost": {
+        "cv_mae": 0.9578041814475957,
+        "best_params": {
+          "colsample_bytree": 0.9,
+          "learning_rate": 0.05,
+          "max_depth": 4,
+          "n_estimators": 250,
+          "subsample": 0.9
+        },
+        "mae": 0.9481194444392856,
+        "rmse": 1.2274033273399252
+      },
+      "catboost": {
+        "cv_mae": 0.9258797163010887,
+        "best_params": {
+          "depth": 5,
+          "iterations": 300,
+          "l2_leaf_reg": 6.0,
+          "learning_rate": 0.05
+        },
+        "mae": 0.9189918211365589,
+        "rmse": 1.186982269033707
+      }
+    }
+  },
+  "model_artifacts": {
+    "result_logistic_regression": "C:\\Users\\leeyong.xian\\Documents\\AccuteYield\\outputs\\model_artifacts\\model_result_logistic_regression.pkl",
+    "result_xgboost": "C:\\Users\\leeyong.xian\\Documents\\AccuteYield\\outputs\\model_artifacts\\model_result_xgboost.pkl",
+    "result_catboost": "C:\\Users\\leeyong.xian\\Documents\\AccuteYield\\outputs\\model_artifacts\\model_result_catboost.pkl"
+  },
+  "feature_importance_path": "C:\\Users\\leeyong.xian\\Documents\\AccuteYield\\outputs\\feature_importance.csv",
+  "artifacts": {
+    "predictions_path": "C:\\Users\\leeyong.xian\\Documents\\AccuteYield\\outputs\\match_predictions_latest_season.csv",
+    "metrics_path": "C:\\Users\\leeyong.xian\\Documents\\AccuteYield\\outputs\\model_summary.json"
+  }
+}

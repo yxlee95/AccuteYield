@@ -1,0 +1,23 @@
+project_name: accuteyield-epl
+dataset: AccuteYield_master_data.csv
+holdout_strategy: latest_season
+targets:
+  - result
+  - total_goals
+feature_policy:
+  use_post_match_statistics: false
+  rolling_form_window: 5
+elo:
+  base_rating: 1500.0
+  home_advantage: 80.0
+  regression_to_mean: 0.75
+  k_factor: 20.0
+models:
+  result:
+    type: logistic_regression
+    param_grid:
+      C: [0.1, 1.0, 3.0, 10.0]
+  total_goals:
+    type: poisson_regression
+    param_grid:
+      alpha: [0.01, 0.1, 1.0, 3.0]

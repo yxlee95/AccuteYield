@@ -1,0 +1,400 @@
+feature,importance,model,target
+HomeTeam_AFC Bournemouth,0.02721704586121249,logistic_regression,result
+HomeTeam_Arsenal,0.24038039795666388,logistic_regression,result
+HomeTeam_Aston Villa,0.11593505703006335,logistic_regression,result
+HomeTeam_Brentford,0.16059619632016334,logistic_regression,result
+HomeTeam_Brighton Hove Albion,0.2353614170438091,logistic_regression,result
+HomeTeam_Burnley,0.1098160920558565,logistic_regression,result
+HomeTeam_Cardiff City,0.14491891596685794,logistic_regression,result
+HomeTeam_Chelsea,0.18637457435932456,logistic_regression,result
+HomeTeam_Crystal Palace,0.1243847738980698,logistic_regression,result
+HomeTeam_Everton,0.06459847659039664,logistic_regression,result
+HomeTeam_Fulham,0.11142468614537065,logistic_regression,result
+HomeTeam_Huddersfield Town,0.2043421841525946,logistic_regression,result
+HomeTeam_Leeds United,0.12638068983100834,logistic_regression,result
+HomeTeam_Leicester City,0.07972324025334265,logistic_regression,result
+HomeTeam_Liverpool,0.24878967260686172,logistic_regression,result
+HomeTeam_Manchester City,0.261863050619771,logistic_regression,result
+HomeTeam_Manchester United,0.1869832274981922,logistic_regression,result
+HomeTeam_Newcastle United,0.11720479156478936,logistic_regression,result
+HomeTeam_Norwich City,0.253707621416238,logistic_regression,result
+HomeTeam_Nottingham Forest,0.13007465297958587,logistic_regression,result
+HomeTeam_Sheffield United,0.24684822737948878,logistic_regression,result
+HomeTeam_Southampton,0.20176901177289422,logistic_regression,result
+HomeTeam_Stoke City,0.07439489652864002,logistic_regression,result
+HomeTeam_Swansea City,0.09953494305119044,logistic_regression,result
+HomeTeam_Tottenham Hotspur,0.18496471408976922,logistic_regression,result
+HomeTeam_Watford,0.14523116420825796,logistic_regression,result
+HomeTeam_West Bromwich,0.17738288432354768,logistic_regression,result
+HomeTeam_West Ham United,0.057261710544245815,logistic_regression,result
+HomeTeam_Wolves,0.011596077194727127,logistic_regression,result
+AwayTeam_AFC Bournemouth,0.20383252662039997,logistic_regression,result
+AwayTeam_Arsenal,0.09924726753089301,logistic_regression,result
+AwayTeam_Aston Villa,0.12487246032200816,logistic_regression,result
+AwayTeam_Brentford,0.11441021081658882,logistic_regression,result
+AwayTeam_Brighton Hove Albion,0.16508919827516463,logistic_regression,result
+AwayTeam_Burnley,0.18365554409985485,logistic_regression,result
+AwayTeam_Cardiff City,0.08273440576998783,logistic_regression,result
+AwayTeam_Chelsea,0.08784119045209522,logistic_regression,result
+AwayTeam_Crystal Palace,0.055993347571431075,logistic_regression,result
+AwayTeam_Everton,0.08253829059921895,logistic_regression,result
+AwayTeam_Fulham,0.06601202740502936,logistic_regression,result
+AwayTeam_Huddersfield Town,0.15554241765822535,logistic_regression,result
+AwayTeam_Leeds United,0.22343584315359366,logistic_regression,result
+AwayTeam_Leicester City,0.05805168722050886,logistic_regression,result
+AwayTeam_Liverpool,0.17881187590011152,logistic_regression,result
+AwayTeam_Manchester City,0.1935410349971718,logistic_regression,result
+AwayTeam_Manchester United,0.1461956233712827,logistic_regression,result
+AwayTeam_Newcastle United,0.08954777507282836,logistic_regression,result
+AwayTeam_Norwich City,0.21335116820287334,logistic_regression,result
+AwayTeam_Nottingham Forest,0.08882777355865891,logistic_regression,result
+AwayTeam_Sheffield United,0.16322789072934005,logistic_regression,result
+AwayTeam_Southampton,0.0644768133640065,logistic_regression,result
+AwayTeam_Stoke City,0.11829175835662871,logistic_regression,result
+AwayTeam_Swansea City,0.08490123181534141,logistic_regression,result
+AwayTeam_Tottenham Hotspur,0.12045683944019492,logistic_regression,result
+AwayTeam_Watford,0.16288891830060473,logistic_regression,result
+AwayTeam_West Bromwich,0.06047490861067664,logistic_regression,result
+AwayTeam_West Ham United,0.03427952600648026,logistic_regression,result
+AwayTeam_Wolves,0.04401311479584127,logistic_regression,result
+Week,0.01541673883078403,logistic_regression,result
+Round,0.10969950888066,logistic_regression,result
+season_start_year,0.011835794094058301,logistic_regression,result
+month,0.01235905036456568,logistic_regression,result
+day_of_week,0.0785156182974634,logistic_regression,result
+is_weekend,0.06339429393829848,logistic_regression,result
+home_matches_before,0.06657491299690234,logistic_regression,result
+away_matches_before,0.07438245559483735,logistic_regression,result
+home_points_per_match,0.08309668071407784,logistic_regression,result
+away_points_per_match,0.04369490918735292,logistic_regression,result
+home_goal_diff_per_match,0.01949964120354689,logistic_regression,result
+away_goal_diff_per_match,0.015113622354918588,logistic_regression,result
+home_goals_for_per_match,0.049695049824839944,logistic_regression,result
+away_goals_for_per_match,0.017740661647820313,logistic_regression,result
+home_goals_against_per_match,0.09185402766074101,logistic_regression,result
+away_goals_against_per_match,0.038933218764215606,logistic_regression,result
+home_att_shots_for_per_match,0.1303771709066334,logistic_regression,result
+away_att_shots_for_per_match,0.08687691163381554,logistic_regression,result
+home_att_sot_for_per_match,0.024792893436334718,logistic_regression,result
+away_att_sot_for_per_match,0.0945752417230834,logistic_regression,result
+home_att_dangerous_attacks_per_match,0.1241223212842349,logistic_regression,result
+away_att_dangerous_attacks_per_match,0.061653580439893246,logistic_regression,result
+home_att_corner_kicks_per_match,0.11246115838060454,logistic_regression,result
+away_att_corner_kicks_per_match,0.0693155637557402,logistic_regression,result
+home_att_free_kicks_per_match,0.07757168541156831,logistic_regression,result
+away_att_free_kicks_per_match,0.11329123719494776,logistic_regression,result
+home_control_possession_per_match,0.09282260813082312,logistic_regression,result
+away_control_possession_per_match,0.06729960898552917,logistic_regression,result
+home_def_shots_against_per_match,0.06690460994747711,logistic_regression,result
+away_def_shots_against_per_match,0.10741478217188678,logistic_regression,result
+home_def_sot_against_per_match,0.04523496877569722,logistic_regression,result
+away_def_sot_against_per_match,0.08164047093882036,logistic_regression,result
+home_def_tackles_per_match,0.05601484367539867,logistic_regression,result
+away_def_tackles_per_match,0.05870402212353403,logistic_regression,result
+home_def_successful_tackles_per_match,0.05531512140104825,logistic_regression,result
+away_def_successful_tackles_per_match,0.04216251167095036,logistic_regression,result
+home_def_interceptions_per_match,0.06752441800414714,logistic_regression,result
+away_def_interceptions_per_match,0.07410743457339,logistic_regression,result
+home_duels_aerials_won_per_match,0.05440556825760992,logistic_regression,result
+away_duels_aerials_won_per_match,0.10239984585749408,logistic_regression,result
+home_att_dribbles_per_match,0.0427118070798528,logistic_regression,result
+away_att_dribbles_per_match,0.06004996021943771,logistic_regression,result
+home_recent_points,0.0622914660965567,logistic_regression,result
+away_recent_points,0.06416196007451168,logistic_regression,result
+home_recent_goal_diff,0.04945915753269459,logistic_regression,result
+away_recent_goal_diff,0.09082377832676385,logistic_regression,result
+home_recent_att_sot_for,0.03962650830877656,logistic_regression,result
+away_recent_att_sot_for,0.03990665713133588,logistic_regression,result
+home_recent_att_corner_kicks,0.0730062652003561,logistic_regression,result
+away_recent_att_corner_kicks,0.03183293915428354,logistic_regression,result
+home_recent_att_free_kicks,0.0897106287465737,logistic_regression,result
+away_recent_att_free_kicks,0.14011738364245482,logistic_regression,result
+home_recent_def_sot_against,0.086982054009187,logistic_regression,result
+away_recent_def_sot_against,0.06990037343309569,logistic_regression,result
+home_recent_possession_for,0.14196716525941025,logistic_regression,result
+away_recent_possession_for,0.05457686743685527,logistic_regression,result
+home_recent_def_tackles,0.041135949397517774,logistic_regression,result
+away_recent_def_tackles,0.06816246730729571,logistic_regression,result
+home_recent_def_successful_tackles,0.004613908416693339,logistic_regression,result
+away_recent_def_successful_tackles,0.08361195738142363,logistic_regression,result
+home_recent_def_interceptions,0.09374027746848453,logistic_regression,result
+away_recent_def_interceptions,0.0684897944330511,logistic_regression,result
+home_recent_duels_aerials_won,0.040878465967201814,logistic_regression,result
+away_recent_duels_aerials_won,0.11395264424897372,logistic_regression,result
+home_recent_att_dribbles,0.061300289347446656,logistic_regression,result
+away_recent_att_dribbles,0.031647709580451426,logistic_regression,result
+home_home_points_per_match,0.09620068579330392,logistic_regression,result
+away_away_points_per_match,0.006142721261484772,logistic_regression,result
+home_elo,0.1329093968335924,logistic_regression,result
+away_elo,0.05864279852054479,logistic_regression,result
+elo_diff,0.056969395729189624,logistic_regression,result
+home_rest_days,0.03958044986682869,logistic_regression,result
+away_rest_days,0.062463818247454304,logistic_regression,result
+home_promoted_this_season,0.02380290298476317,logistic_regression,result
+away_promoted_this_season,0.08965556749443025,logistic_regression,result
+HomeTeam_AFC Bournemouth,0.004028799943625927,xgboost,result
+HomeTeam_Arsenal,0.007791140582412481,xgboost,result
+HomeTeam_Aston Villa,0.00880907941609621,xgboost,result
+HomeTeam_Brentford,0.004996036645025015,xgboost,result
+HomeTeam_Brighton Hove Albion,0.007676426321268082,xgboost,result
+HomeTeam_Burnley,0.0025043394416570663,xgboost,result
+HomeTeam_Cardiff City,0.0,xgboost,result
+HomeTeam_Chelsea,0.010855101980268955,xgboost,result
+HomeTeam_Crystal Palace,0.005709483753889799,xgboost,result
+HomeTeam_Everton,0.010379597544670105,xgboost,result
+HomeTeam_Fulham,0.003875159425660968,xgboost,result
+HomeTeam_Huddersfield Town,0.006076499354094267,xgboost,result
+HomeTeam_Leeds United,0.005969700403511524,xgboost,result
+HomeTeam_Leicester City,0.007897159084677696,xgboost,result
+HomeTeam_Liverpool,0.006645055487751961,xgboost,result
+HomeTeam_Manchester City,0.006887886673212051,xgboost,result
+HomeTeam_Manchester United,0.008605553768575191,xgboost,result
+HomeTeam_Newcastle United,0.007017164956778288,xgboost,result
+HomeTeam_Norwich City,0.008981090970337391,xgboost,result
+HomeTeam_Nottingham Forest,0.0,xgboost,result
+HomeTeam_Sheffield United,0.005101307760924101,xgboost,result
+HomeTeam_Southampton,0.009456935338675976,xgboost,result
+HomeTeam_Stoke City,0.0,xgboost,result
+HomeTeam_Swansea City,0.006626231130212545,xgboost,result
+HomeTeam_Tottenham Hotspur,0.00794057734310627,xgboost,result
+HomeTeam_Watford,0.008291869424283504,xgboost,result
+HomeTeam_West Bromwich,0.007420135196298361,xgboost,result
+HomeTeam_West Ham United,0.009801137261092663,xgboost,result
+HomeTeam_Wolves,0.0097206961363554,xgboost,result
+AwayTeam_AFC Bournemouth,0.004350375384092331,xgboost,result
+AwayTeam_Arsenal,0.006575436796993017,xgboost,result
+AwayTeam_Aston Villa,0.004558025859296322,xgboost,result
+AwayTeam_Brentford,0.011054758913815022,xgboost,result
+AwayTeam_Brighton Hove Albion,0.0070275976322591305,xgboost,result
+AwayTeam_Burnley,0.008229624480009079,xgboost,result
+AwayTeam_Cardiff City,0.0033959979191422462,xgboost,result
+AwayTeam_Chelsea,0.008480462245643139,xgboost,result
+AwayTeam_Crystal Palace,0.006580633576959372,xgboost,result
+AwayTeam_Everton,0.005671168211847544,xgboost,result
+AwayTeam_Fulham,0.0,xgboost,result
+AwayTeam_Huddersfield Town,0.0026295206043869257,xgboost,result
+AwayTeam_Leeds United,0.0066611142829060555,xgboost,result
+AwayTeam_Leicester City,0.004752680193632841,xgboost,result
+AwayTeam_Liverpool,0.006627952679991722,xgboost,result
+AwayTeam_Manchester City,0.004960056859999895,xgboost,result
+AwayTeam_Manchester United,0.010039337910711765,xgboost,result
+AwayTeam_Newcastle United,0.007485020440071821,xgboost,result
+AwayTeam_Norwich City,0.005127680487930775,xgboost,result
+AwayTeam_Nottingham Forest,0.0035692905075848103,xgboost,result
+AwayTeam_Sheffield United,0.0,xgboost,result
+AwayTeam_Southampton,0.007978929206728935,xgboost,result
+AwayTeam_Stoke City,0.0,xgboost,result
+AwayTeam_Swansea City,0.0036051953211426735,xgboost,result
+AwayTeam_Tottenham Hotspur,0.009112190455198288,xgboost,result
+AwayTeam_Watford,0.004609175492078066,xgboost,result
+AwayTeam_West Bromwich,0.011894945986568928,xgboost,result
+AwayTeam_West Ham United,0.004679328761994839,xgboost,result
+AwayTeam_Wolves,0.0070408121682703495,xgboost,result
+Week,0.008527226746082306,xgboost,result
+Round,0.008027724921703339,xgboost,result
+season_start_year,0.005102986469864845,xgboost,result
+month,0.0068336776457726955,xgboost,result
+day_of_week,0.007360739633440971,xgboost,result
+is_weekend,0.016591791063547134,xgboost,result
+home_matches_before,0.0093817338347435,xgboost,result
+away_matches_before,0.008192667737603188,xgboost,result
+home_points_per_match,0.007615461479872465,xgboost,result
+away_points_per_match,0.007428532466292381,xgboost,result
+home_goal_diff_per_match,0.007685154676437378,xgboost,result
+away_goal_diff_per_match,0.008887053467333317,xgboost,result
+home_goals_for_per_match,0.008153976872563362,xgboost,result
+away_goals_for_per_match,0.007612055633217096,xgboost,result
+home_goals_against_per_match,0.008111397735774517,xgboost,result
+away_goals_against_per_match,0.008449125103652477,xgboost,result
+home_att_shots_for_per_match,0.010152239352464676,xgboost,result
+away_att_shots_for_per_match,0.008493834175169468,xgboost,result
+home_att_sot_for_per_match,0.008434752933681011,xgboost,result
+away_att_sot_for_per_match,0.011535107158124447,xgboost,result
+home_att_dangerous_attacks_per_match,0.008287324570119381,xgboost,result
+away_att_dangerous_attacks_per_match,0.007685866206884384,xgboost,result
+home_att_corner_kicks_per_match,0.008972294628620148,xgboost,result
+away_att_corner_kicks_per_match,0.00793082918971777,xgboost,result
+home_att_free_kicks_per_match,0.008051145821809769,xgboost,result
+away_att_free_kicks_per_match,0.007943212054669857,xgboost,result
+home_control_possession_per_match,0.008475933223962784,xgboost,result
+away_control_possession_per_match,0.007967988960444927,xgboost,result
+home_def_shots_against_per_match,0.008997142314910889,xgboost,result
+away_def_shots_against_per_match,0.009502802044153214,xgboost,result
+home_def_sot_against_per_match,0.010323787108063698,xgboost,result
+away_def_sot_against_per_match,0.008006970398128033,xgboost,result
+home_def_tackles_per_match,0.007400715723633766,xgboost,result
+away_def_tackles_per_match,0.008214941248297691,xgboost,result
+home_def_successful_tackles_per_match,0.008787513710558414,xgboost,result
+away_def_successful_tackles_per_match,0.007662957068532705,xgboost,result
+home_def_interceptions_per_match,0.00956724677234888,xgboost,result
+away_def_interceptions_per_match,0.00831206701695919,xgboost,result
+home_duels_aerials_won_per_match,0.008656978607177734,xgboost,result
+away_duels_aerials_won_per_match,0.008471191860735416,xgboost,result
+home_att_dribbles_per_match,0.008444095961749554,xgboost,result
+away_att_dribbles_per_match,0.007892132736742496,xgboost,result
+home_recent_points,0.008278615772724152,xgboost,result
+away_recent_points,0.008327293209731579,xgboost,result
+home_recent_goal_diff,0.007840806618332863,xgboost,result
+away_recent_goal_diff,0.009421070106327534,xgboost,result
+home_recent_att_sot_for,0.008152277208864689,xgboost,result
+away_recent_att_sot_for,0.007634879555553198,xgboost,result
+home_recent_att_corner_kicks,0.008148345164954662,xgboost,result
+away_recent_att_corner_kicks,0.00818999856710434,xgboost,result
+home_recent_att_free_kicks,0.007920164614915848,xgboost,result
+away_recent_att_free_kicks,0.007255005184561014,xgboost,result
+home_recent_def_sot_against,0.008674356155097485,xgboost,result
+away_recent_def_sot_against,0.008150205947458744,xgboost,result
+home_recent_possession_for,0.00891846138983965,xgboost,result
+away_recent_possession_for,0.008635894395411015,xgboost,result
+home_recent_def_tackles,0.0078079490922391415,xgboost,result
+away_recent_def_tackles,0.00844522938132286,xgboost,result
+home_recent_def_successful_tackles,0.008563785813748837,xgboost,result
+away_recent_def_successful_tackles,0.00834621675312519,xgboost,result
+home_recent_def_interceptions,0.007571476045995951,xgboost,result
+away_recent_def_interceptions,0.00797525979578495,xgboost,result
+home_recent_duels_aerials_won,0.008142933249473572,xgboost,result
+away_recent_duels_aerials_won,0.008728300221264362,xgboost,result
+home_recent_att_dribbles,0.008126791566610336,xgboost,result
+away_recent_att_dribbles,0.007532337214797735,xgboost,result
+home_home_points_per_match,0.008307505398988724,xgboost,result
+away_away_points_per_match,0.009050307795405388,xgboost,result
+home_elo,0.009747673757374287,xgboost,result
+away_elo,0.007467435672879219,xgboost,result
+elo_diff,0.03456512466073036,xgboost,result
+home_rest_days,0.00728669622913003,xgboost,result
+away_rest_days,0.007139170542359352,xgboost,result
+home_promoted_this_season,0.0028304639272391796,xgboost,result
+away_promoted_this_season,0.002924129366874695,xgboost,result
+HomeTeam_AFC Bournemouth,0.0,catboost,result
+HomeTeam_Arsenal,0.09659372952461777,catboost,result
+HomeTeam_Aston Villa,0.008851977034294555,catboost,result
+HomeTeam_Brentford,0.0,catboost,result
+HomeTeam_Brighton Hove Albion,0.18157326263817572,catboost,result
+HomeTeam_Burnley,0.0,catboost,result
+HomeTeam_Cardiff City,0.0,catboost,result
+HomeTeam_Chelsea,0.18075230657541663,catboost,result
+HomeTeam_Crystal Palace,0.018119710661522938,catboost,result
+HomeTeam_Everton,0.11494030628610091,catboost,result
+HomeTeam_Fulham,0.0,catboost,result
+HomeTeam_Huddersfield Town,0.009243649914130847,catboost,result
+HomeTeam_Leeds United,0.0,catboost,result
+HomeTeam_Leicester City,0.0,catboost,result
+HomeTeam_Liverpool,0.0,catboost,result
+HomeTeam_Manchester City,0.06477349872453271,catboost,result
+HomeTeam_Manchester United,0.0,catboost,result
+HomeTeam_Newcastle United,0.05710393233393609,catboost,result
+HomeTeam_Norwich City,0.03809710420396611,catboost,result
+HomeTeam_Nottingham Forest,0.011329040750482673,catboost,result
+HomeTeam_Sheffield United,0.0,catboost,result
+HomeTeam_Southampton,0.015682723573361472,catboost,result
+HomeTeam_Stoke City,0.0,catboost,result
+HomeTeam_Swansea City,0.0,catboost,result
+HomeTeam_Tottenham Hotspur,0.0,catboost,result
+HomeTeam_Watford,0.008404962720280445,catboost,result
+HomeTeam_West Bromwich,0.06682425552070652,catboost,result
+HomeTeam_West Ham United,0.0,catboost,result
+HomeTeam_Wolves,0.0,catboost,result
+AwayTeam_AFC Bournemouth,0.03376519825870511,catboost,result
+AwayTeam_Arsenal,0.0,catboost,result
+AwayTeam_Aston Villa,0.024046038877619712,catboost,result
+AwayTeam_Brentford,0.0,catboost,result
+AwayTeam_Brighton Hove Albion,0.11067164969190342,catboost,result
+AwayTeam_Burnley,0.06440593243370751,catboost,result
+AwayTeam_Cardiff City,0.0,catboost,result
+AwayTeam_Chelsea,0.021666048559009894,catboost,result
+AwayTeam_Crystal Palace,0.04843391123534874,catboost,result
+AwayTeam_Everton,0.02211824333874346,catboost,result
+AwayTeam_Fulham,0.0,catboost,result
+AwayTeam_Huddersfield Town,0.0,catboost,result
+AwayTeam_Leeds United,0.0,catboost,result
+AwayTeam_Leicester City,0.024044816600974354,catboost,result
+AwayTeam_Liverpool,0.00901367013472174,catboost,result
+AwayTeam_Manchester City,0.03243840851575844,catboost,result
+AwayTeam_Manchester United,0.018133147914659923,catboost,result
+AwayTeam_Newcastle United,0.046318141266719015,catboost,result
+AwayTeam_Norwich City,0.027246189597006545,catboost,result
+AwayTeam_Nottingham Forest,0.0,catboost,result
+AwayTeam_Sheffield United,0.0,catboost,result
+AwayTeam_Southampton,0.0,catboost,result
+AwayTeam_Stoke City,0.0,catboost,result
+AwayTeam_Swansea City,0.0,catboost,result
+AwayTeam_Tottenham Hotspur,0.02337185604564266,catboost,result
+AwayTeam_Watford,0.0,catboost,result
+AwayTeam_West Bromwich,0.027431473186244473,catboost,result
+AwayTeam_West Ham United,0.0,catboost,result
+AwayTeam_Wolves,0.0,catboost,result
+Week,0.8887556465829438,catboost,result
+Round,0.6620409581570578,catboost,result
+season_start_year,0.24685472565761152,catboost,result
+month,0.28221373718383647,catboost,result
+day_of_week,1.0615096607392114,catboost,result
+is_weekend,0.12380740453437658,catboost,result
+home_matches_before,0.48020430214880666,catboost,result
+away_matches_before,0.9527182877322035,catboost,result
+home_points_per_match,0.7025256093021036,catboost,result
+away_points_per_match,0.6866494890806658,catboost,result
+home_goal_diff_per_match,0.6928481198582428,catboost,result
+away_goal_diff_per_match,1.1028835545691813,catboost,result
+home_goals_for_per_match,1.18862661312276,catboost,result
+away_goals_for_per_match,1.388599755995594,catboost,result
+home_goals_against_per_match,1.130934098830728,catboost,result
+away_goals_against_per_match,1.5327041493248719,catboost,result
+home_att_shots_for_per_match,1.4580170795781942,catboost,result
+away_att_shots_for_per_match,1.2150386696097806,catboost,result
+home_att_sot_for_per_match,1.9979969857582462,catboost,result
+away_att_sot_for_per_match,2.0750458137398082,catboost,result
+home_att_dangerous_attacks_per_match,1.7687413000514147,catboost,result
+away_att_dangerous_attacks_per_match,0.8391649028108851,catboost,result
+home_att_corner_kicks_per_match,1.9798040188207913,catboost,result
+away_att_corner_kicks_per_match,1.5137315120071924,catboost,result
+home_att_free_kicks_per_match,1.8080179475234575,catboost,result
+away_att_free_kicks_per_match,1.3904185558948166,catboost,result
+home_control_possession_per_match,1.3882885130150093,catboost,result
+away_control_possession_per_match,1.4396447610574188,catboost,result
+home_def_shots_against_per_match,1.4792508916008622,catboost,result
+away_def_shots_against_per_match,2.0635173245682226,catboost,result
+home_def_sot_against_per_match,1.8825670380358506,catboost,result
+away_def_sot_against_per_match,1.2101304268882194,catboost,result
+home_def_tackles_per_match,1.0830007588927253,catboost,result
+away_def_tackles_per_match,1.3854377305587555,catboost,result
+home_def_successful_tackles_per_match,1.1205844597236443,catboost,result
+away_def_successful_tackles_per_match,1.3148004635822563,catboost,result
+home_def_interceptions_per_match,1.9038631918609048,catboost,result
+away_def_interceptions_per_match,0.900234094427399,catboost,result
+home_duels_aerials_won_per_match,2.0366212263727874,catboost,result
+away_duels_aerials_won_per_match,1.0390749339210767,catboost,result
+home_att_dribbles_per_match,0.977162196809291,catboost,result
+away_att_dribbles_per_match,1.3830565049255583,catboost,result
+home_recent_points,0.49190401069268874,catboost,result
+away_recent_points,0.8551043522298422,catboost,result
+home_recent_goal_diff,0.5329259627779229,catboost,result
+away_recent_goal_diff,1.289326547176738,catboost,result
+home_recent_att_sot_for,0.6855767043671084,catboost,result
+away_recent_att_sot_for,1.3247509107627495,catboost,result
+home_recent_att_corner_kicks,2.0557881974666734,catboost,result
+away_recent_att_corner_kicks,1.396568207806777,catboost,result
+home_recent_att_free_kicks,0.9587244899898506,catboost,result
+away_recent_att_free_kicks,1.212172667488947,catboost,result
+home_recent_def_sot_against,1.9333563544176282,catboost,result
+away_recent_def_sot_against,1.4792282533614518,catboost,result
+home_recent_possession_for,2.284527032466838,catboost,result
+away_recent_possession_for,1.2581301940494567,catboost,result
+home_recent_def_tackles,0.8275443929210479,catboost,result
+away_recent_def_tackles,1.7882043150429106,catboost,result
+home_recent_def_successful_tackles,0.7818034316566265,catboost,result
+away_recent_def_successful_tackles,0.9195627887884633,catboost,result
+home_recent_def_interceptions,1.007915637672316,catboost,result
+away_recent_def_interceptions,0.5066110461267977,catboost,result
+home_recent_duels_aerials_won,2.1052095790987817,catboost,result
+away_recent_duels_aerials_won,2.191643428410243,catboost,result
+home_recent_att_dribbles,0.9309020157928528,catboost,result
+away_recent_att_dribbles,0.9701341049164142,catboost,result
+home_home_points_per_match,2.1401073225286917,catboost,result
+away_away_points_per_match,0.5120976201778795,catboost,result
+home_elo,3.7764011171132066,catboost,result
+away_elo,1.0460372534814495,catboost,result
+elo_diff,7.441110001827198,catboost,result
+home_rest_days,0.992689421891154,catboost,result
+away_rest_days,1.1214600365262295,catboost,result
+home_promoted_this_season,0.0,catboost,result
+away_promoted_this_season,0.0,catboost,result
